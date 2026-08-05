@@ -16,11 +16,15 @@ RSpec.describe RSpectre do
       context 'named' do
         subject(:named) { 'a' }
         ^^^^^^^^^^^^^^^ UnusedSubject: Unused `subject` definition.
+
+        it { }
       end
 
       context 'anonymous' do
         subject { 'a' }
         ^^^^^^^ UnusedSubject: Unused `subject` definition.
+
+        it { }
       end
 
       context 'named but referenced anonymous' do

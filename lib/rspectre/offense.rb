@@ -8,7 +8,8 @@ module RSpectre
       'UnusedLet'         => 'Unused `let` definition.',
       'UnusedSubject'     => 'Unused `subject` definition.',
       'UnusedSharedSetup' => 'Unused `shared_examples`, `shared_examples_for`, or ' \
-                             '`shared_context` definition.'
+                             '`shared_context` definition.',
+      'EmptyExampleGroup' => 'Empty example group detected.'
     }.freeze
 
     def self.parse(type, node)
