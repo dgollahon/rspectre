@@ -27,6 +27,8 @@ RSpec.describe RSpectre do
         shared_examples 'bar' do
         ^^^^^^^^^^^^^^^^^^^^^ UnusedSharedSetup: Unused `shared_examples`, `shared_examples_for`, or `shared_context` definition.
         end
+
+        it { }
       end
 
       describe 'unused qux' do
@@ -37,6 +39,8 @@ RSpec.describe RSpectre do
 
           specify { 'an example' }
         end
+
+        it { }
       end
 
       shared_context 'used context', :tag do

@@ -51,6 +51,8 @@ RSpec.describe RSpectre do
       context 'duplicated name' do
         let(:used) { 'not actually used' }
         ^^^^^^^^^^ UnusedLet: Unused `let` definition.
+
+        it { }
       end
 
       context 'block-pass cases' do

@@ -41,6 +41,7 @@ require 'rspectre/linter'
 require 'rspectre/linter/unused_let'
 require 'rspectre/linter/unused_subject'
 require 'rspectre/linter/unused_shared_setup'
+require 'rspectre/linter/empty_example_group'
 
 module RSpectre
   TRACKER = Tracker.new
