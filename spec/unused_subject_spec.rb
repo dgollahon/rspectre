@@ -28,6 +28,12 @@ RSpec.describe RSpectre do
 
         specify { expect(subject).to eql('a') }
       end
+
+      context 'named and referenced by name' do
+        subject(:referenced_by_name) { 'a' }
+
+        specify { expect(referenced_by_name).to eql('a') }
+      end
     end
   RUBY
 end
