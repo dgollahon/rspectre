@@ -2,6 +2,8 @@
 
 ## [Master (Unreleased)]
 
+- Fix infinite recursion when a helper is also defined by a prepended module, as `test-prof`'s `let_it_be` does [#94](https://github.com/dgollahon/rspectre/pull/94) ([@Darhazer])
+
 ## [0.2.0]
 
 - Fix argument forwarding in shared examples and contexts [#91](https://github.com/dgollahon/rspectre/pull/91) ([@dgollahon])
@@ -55,3 +57,4 @@
 
 [@dgollahon]: https://github.com/dgollahon
 [@bquorning]: https://github.com/bquorning
+[@Darhazer]: https://github.com/Darhazer
