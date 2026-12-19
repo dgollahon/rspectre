@@ -2,6 +2,8 @@
 
 ## [Master (Unreleased)]
 
+- Allow `prism` 2 [#95](https://github.com/dgollahon/rspectre/pull/95) ([@sferik])
+
 ## [0.2.0]
 
 - Fix argument forwarding in shared examples and contexts [#91](https://github.com/dgollahon/rspectre/pull/91) ([@dgollahon])
@@ -55,3 +57,4 @@
 
 [@dgollahon]: https://github.com/dgollahon
 [@bquorning]: https://github.com/bquorning
+[@sferik]: https://github.com/sferik
